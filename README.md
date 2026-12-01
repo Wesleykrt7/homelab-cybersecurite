@@ -55,6 +55,8 @@ flowchart LR
 | B3 | Analyser une capture réseau suspecte avec Wireshark | protocoles, analyse de trafic | 🔄 à documenter |
 | B4 | Segmenter le réseau avec pfSense (VLAN, règles de pare-feu) | réseau, filtrage | 🔄 à documenter |
 | B5 | Traiter une alerte de bout en bout dans TheHive | réponse à incident | 🔄 à documenter |
+| B6 | Auditer le durcissement d'un serveur Linux selon les benchmarks CIS | durcissement, conformité | 🔄 à documenter |
+| B7 | Enquêter sur une adresse IP ou un domaine suspect avec des outils OSINT | threat intelligence | 🔄 à documenter |
 
 ---
 
@@ -81,6 +83,25 @@ flowchart LR
 
 ---
 
+## ☁️ Lab cloud : un serveur Linux sécurisé, gratuit
+
+| # | Lab | Compétences | Statut |
+|---|---|---|---|
+| C1 | Créer un serveur Linux sur **Oracle Cloud Free Tier** (offre gratuite à vie) | cloud, VPS | 🔄 à documenter |
+| C2 | Le durcir : connexion SSH par clé uniquement, pare-feu (UFW), **Fail2ban**, mises à jour automatiques | durcissement Linux | 🔄 à documenter |
+| C3 | Ne jamais stocker de secrets en clair sur le serveur (gestionnaire de secrets) | gestion des secrets | 🔄 à documenter |
+| C4 | Envoyer ses journaux vers Wazuh pour le superviser (lien avec B1) | supervision cloud | 🔄 à documenter |
+
+## 🤖 IA & sécurité
+
+| # | Lab | Compétences | Statut |
+|---|---|---|---|
+| A1 | Auditer le code de mon projet [Flask_Projet_SQLite](https://github.com/Wesleykrt7/Flask_Projet_SQLite) avec [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) (6 phases, chaque faille vérifiée par un second agent) | revue de code, AppSec | 🔄 à documenter |
+| A2 | Déployer [AiSOC](https://github.com/beenuar/AiSOC), un SOC open source où l'IA trie les alertes et un humain valide chaque réponse | SOC augmenté par l'IA | 🔄 à documenter |
+| A3 | Vérifier la sécurité d'une skill d'IA avant de l'installer avec [NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector) | sécurité de la chaîne d'approvisionnement | 🔄 à documenter |
+
+---
+
 ## ⚖️ Lien avec la GRC
 
 Chaque lab se termine par une courte analyse **risque → mesure de sécurité**, reliée aux référentiels :
@@ -96,6 +117,9 @@ Chaque lab se termine par une courte analyse **risque → mesure de sécurité**
 - [TryHackMe](https://tryhackme.com) : parcours SOC Level 1 et Pre-Security
 - [Simulation Cyber Deloitte (Forage)](https://www.theforage.com/simulations/deloitte-au/cyber-c1e3) : analyse d'une fuite de données
 - [CyberClash](https://cyberclash.io) : compétitions cyber en ligne
+- [Fortinet Training](https://training.fortinet.com) : « Introduction to the Threat Landscape », certificat gratuit
+- [Cisco NetAcad](https://www.netacad.com/courses/it-essentials) : IT Essentials, Linux Essentials
+- [OSINT4all](https://start.me/p/L1rEYQ/osint4all) et [osintgems](https://osintgems.com) : outils d'enquête en sources ouvertes (usage éthique uniquement)
 
 ## 📚 Ressources qui ont inspiré ce lab
 
@@ -104,6 +128,7 @@ Chaque lab se termine par une courte analyse **risque → mesure de sécurité**
 - [beenuar/AiSOC](https://github.com/beenuar/AiSOC) : SOC open source assisté par l'IA
 - [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) : l'IA au service de la cybersécurité
 - [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) : sécurité des outils d'IA
+- [Tutoriel IT-Connect : serveur VPS gratuit chez Oracle Cloud](https://www.it-connect.fr/un-serveur-vps-gratuit-chez-oracle-cloud-ideal-pour-vos-projets-personnels/)
 
 ---
 
