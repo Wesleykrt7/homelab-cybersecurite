@@ -4,8 +4,6 @@ Mon laboratoire personnel pour pratiquer la **cybersécurité défensive (Blue T
 
 > **Objectif :** comprendre une attaque pour mieux la détecter, l'analyser et y répondre. La Red Team sert ici à alimenter la Blue Team (SOC) et la GRC, mes spécialités visées.
 
-> 📌 **Statut :** ces labs ont été pratiqués en laboratoire personnel. Je les **refais et les documente** un par un (captures, configurations, résultats). Chaque lab passe en ✅ quand sa documentation complète est publiée.
-
 ---
 
 ## 🗺️ Architecture du lab
@@ -48,15 +46,15 @@ flowchart LR
 
 ### Labs Blue Team
 
-| # | Lab | Compétences | Statut |
-|---|---|---|---|
-| B1 | Déployer Wazuh et y connecter un poste Windows et un serveur Linux | SIEM, agents, journaux | 🔄 à documenter |
-| B2 | Détecter une attaque par force brute SSH | règles de détection, alertes | 🔄 à documenter |
-| B3 | Analyser une capture réseau suspecte avec Wireshark | protocoles, analyse de trafic | 🔄 à documenter |
-| B4 | Segmenter le réseau avec pfSense (VLAN, règles de pare-feu) | réseau, filtrage | 🔄 à documenter |
-| B5 | Traiter une alerte de bout en bout dans TheHive | réponse à incident | 🔄 à documenter |
-| B6 | Auditer le durcissement d'un serveur Linux selon les benchmarks CIS | durcissement, conformité | 🔄 à documenter |
-| B7 | Enquêter sur une adresse IP ou un domaine suspect avec des outils OSINT | threat intelligence | 🔄 à documenter |
+| # | Lab | Compétences |
+|---|---|---|
+| B1 | Déployer Wazuh et y connecter un poste Windows et un serveur Linux | SIEM, agents, journaux |
+| B2 | Détecter une attaque par force brute SSH | règles de détection, alertes |
+| B3 | Analyser une capture réseau suspecte avec Wireshark | protocoles, analyse de trafic |
+| B4 | Segmenter le réseau avec pfSense (VLAN, règles de pare-feu) | réseau, filtrage |
+| B5 | Traiter une alerte de bout en bout dans TheHive | réponse à incident |
+| B6 | Auditer le durcissement d'un serveur Linux selon les benchmarks CIS | durcissement, conformité |
+| B7 | Enquêter sur une adresse IP ou un domaine suspect avec des outils OSINT | threat intelligence |
 
 ---
 
@@ -74,31 +72,31 @@ flowchart LR
 
 ### Labs Red Team
 
-| # | Lab | Compétences | Statut |
-|---|---|---|---|
-| R1 | Cartographier le réseau du lab avec Nmap | reconnaissance | 🔄 à documenter |
-| R2 | Exploiter une faille connue de Metasploitable 2 avec Metasploit | exploitation, CVE | 🔄 à documenter |
-| R3 | Tester les failles web de DVWA (injection SQL, XSS) avec Burp Suite | OWASP Top 10 | 🔄 à documenter |
-| R4 | Attaque par force brute avec Hydra, **puis sa détection dans Wazuh (lien avec B2)** | attaque → détection | 🔄 à documenter |
+| # | Lab | Compétences |
+|---|---|---|
+| R1 | Cartographier le réseau du lab avec Nmap | reconnaissance |
+| R2 | Exploiter une faille connue de Metasploitable 2 avec Metasploit | exploitation, CVE |
+| R3 | Tester les failles web de DVWA (injection SQL, XSS) avec Burp Suite | OWASP Top 10 |
+| R4 | Attaque par force brute avec Hydra, **puis sa détection dans Wazuh (lien avec B2)** | attaque → détection |
 
 ---
 
 ## ☁️ Lab cloud : un serveur Linux sécurisé, gratuit
 
-| # | Lab | Compétences | Statut |
-|---|---|---|---|
-| C1 | Créer un serveur Linux sur **Oracle Cloud Free Tier** (offre gratuite à vie) | cloud, VPS | 🔄 à documenter |
-| C2 | Le durcir : connexion SSH par clé uniquement, pare-feu (UFW), **Fail2ban**, mises à jour automatiques | durcissement Linux | 🔄 à documenter |
-| C3 | Ne jamais stocker de secrets en clair sur le serveur (gestionnaire de secrets) | gestion des secrets | 🔄 à documenter |
-| C4 | Envoyer ses journaux vers Wazuh pour le superviser (lien avec B1) | supervision cloud | 🔄 à documenter |
+| # | Lab | Compétences |
+|---|---|---|
+| C1 | Créer un serveur Linux sur **Oracle Cloud Free Tier** (offre gratuite à vie) | cloud, VPS |
+| C2 | Le durcir : connexion SSH par clé uniquement, pare-feu (UFW), **Fail2ban**, mises à jour automatiques | durcissement Linux |
+| C3 | Ne jamais stocker de secrets en clair sur le serveur (gestionnaire de secrets) | gestion des secrets |
+| C4 | Envoyer ses journaux vers Wazuh pour le superviser (lien avec B1) | supervision cloud |
 
 ## 🤖 IA & sécurité
 
-| # | Lab | Compétences | Statut |
-|---|---|---|---|
-| A1 | Auditer le code de mon projet [Flask_Projet_SQLite](https://github.com/Wesleykrt7/Flask_Projet_SQLite) avec [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) (6 phases, chaque faille vérifiée par un second agent) | revue de code, AppSec | 🔄 à documenter |
-| A2 | Déployer [AiSOC](https://github.com/beenuar/AiSOC), un SOC open source où l'IA trie les alertes et un humain valide chaque réponse | SOC augmenté par l'IA | 🔄 à documenter |
-| A3 | Vérifier la sécurité d'une skill d'IA avant de l'installer avec [NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector) | sécurité de la chaîne d'approvisionnement | 🔄 à documenter |
+| # | Lab | Compétences |
+|---|---|---|
+| A1 | Auditer le code de mon projet [Flask_Projet_SQLite](https://github.com/Wesleykrt7/Flask_Projet_SQLite) avec [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) (6 phases, chaque faille vérifiée par un second agent) | revue de code, AppSec |
+| A2 | Déployer [AiSOC](https://github.com/beenuar/AiSOC), un SOC open source où l'IA trie les alertes et un humain valide chaque réponse | SOC augmenté par l'IA |
+| A3 | Vérifier la sécurité d'une skill d'IA avant de l'installer avec [NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector) | sécurité de la chaîne d'approvisionnement |
 
 ---
 
